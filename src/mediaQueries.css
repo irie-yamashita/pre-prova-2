@@ -1,0 +1,22 @@
+
+/*desktop*/
+body {
+  font-size: 22px;
+  background-color: #b0b0b0;
+}
+
+
+/* tablet -> md: ≤1023px */
+@media (max-width: 1023px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+/* mobile -> sm: ≤767px */
+@media (max-width: 767px) {
+  body {
+    font-size: 15px;
+  }
+}
+

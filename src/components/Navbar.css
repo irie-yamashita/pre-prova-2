@@ -1,0 +1,12 @@
+
+nav {
+    @apply flex items-center justify-between px-4 py-5 bg-blue-950 text-white sticky top-0 z-50;
+}
+
+nav ul {
+    @apply flex items-center gap-2;
+}
+
+.active {
+    @apply text-yellow-500;
+}

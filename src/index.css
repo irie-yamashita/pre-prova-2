@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.container {
+  @apply max-w-[1170px] mx-auto px-6 xl:px-0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+h1 {
+  @apply font-bold text-4xl;
+}
+
+.btn {
+  @apply bg-blue-950 text-yellow-400 rounded-md px-5 py-2 w-fit;
+}
+
+.btn:hover {
+  @apply bg-blue-950/90;
+}
+
+.btn:focus {
+  @apply ring-0 ring-yellow-400;
+}
